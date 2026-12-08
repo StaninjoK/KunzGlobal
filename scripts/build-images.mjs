@@ -65,9 +65,8 @@ for (const lang of ["en", "es", "de", "pt"]) {
     prepare: (img) => img.extract({ left: 452, top: 806, width: 980, height: 560 }),
   });
 }
-await responsive("sourcing-warehouse", SRC.tops("13.47.56 (1)"), [800, 1600], { fallback: 1600, quality: 76 });
-await responsive("sourcing-warehouse-tall", SRC.tops("13.47.56 (2)"), [480, 747], { fallback: 747, quality: 76 });
-await responsive("sourcing-tops", SRC.tops("13.47.52"), [800, 1600], { fallback: 1600, quality: 76 });
+// Kunz Sourcing: photos from the combing mill were removed on request of the mill (December 2026).
+// public/img/sourcing-fibre*.{webp,jpg} is a neutral graphic (no photo) committed as is; do not add mill photos again.
 await responsive("stanley-kunz", SRC.portrait, [400, 800], {
   fallback: 800,
   prepare: (img) => img.resize({ width: 800, height: 1000, fit: "cover", position: "attention" }),

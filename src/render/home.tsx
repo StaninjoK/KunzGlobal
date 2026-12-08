@@ -191,8 +191,8 @@ export function Home({ ctx }: { ctx: PageContext }) {
               media={
                 <>
                   <CardPhoto
-                    wide={{ name: "sourcing-warehouse", widths: [800, 1600], w: 1600, h: 747, fallback: 1600 }}
-                    narrow={{ name: "sourcing-warehouse-tall", widths: [480, 747], w: 747, h: 1600, fallback: 747 }}
+                    wide={{ name: "sourcing-fibre", widths: [800, 1600], w: 1600, h: 747, fallback: 1600 }}
+                    narrow={{ name: "sourcing-fibre-tall", widths: [480, 747], w: 747, h: 1600, fallback: 747 }}
                   />
                   <span className="card__tag card__tag--lines">
                     {t.portfolio.sourcingLines.map((line, i) => (
@@ -414,7 +414,7 @@ export function Home({ ctx }: { ctx: PageContext }) {
 
           <article className="feature">
             <div className="feature__media feature__media--photo" data-reveal="media">
-              <Picture className="parallax" name="sourcing-warehouse" widths={[800, 1600]} fallback={1600} alt={f.sourcing.alt} sizes="(min-width: 1000px) 62vw, 100vw" width={1600} height={747} />
+              <Picture className="parallax" name="sourcing-fibre" widths={[800, 1600]} fallback={1600} alt="" sizes="(min-width: 1000px) 62vw, 100vw" width={1600} height={747} />
             </div>
             <div className="feature__body">
               <p className="feature__kicker" data-reveal>
